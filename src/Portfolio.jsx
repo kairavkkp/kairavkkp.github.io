@@ -15,7 +15,7 @@ import {
 // ─────────────────────────────────────────────────────────────
 const PROFILE = {
   name: "Kairav Pithadia",
-  role: "Backend & DevOps Engineer",
+  role: "Full Stack, Backend & DevOps Engineer",
   blurb:
     "6+ years building scalable async systems on AWS. Specialized in document processing pipelines, event-driven architectures, and AI-powered automation.",
   location: "Ahmedabad, Gujarat, India",
@@ -24,7 +24,7 @@ const PROFILE = {
   linkedin: "https://linkedin.com/in/kairav-pithadia",
   twitter: "https://x.com/Kairavk",
   resume: "/Kairav_Resume_2026_4.pdf",
-  available: true,
+  available: false,
 };
 
 const STACK = [
@@ -32,6 +32,7 @@ const STACK = [
   "Go",
   "JavaScript",
   "React",
+  "NextJS",
   "AWS",
   "PostgreSQL",
   "MongoDB",
@@ -69,6 +70,12 @@ const PROJECTS = [
 ];
 
 const EXPERIENCE = [
+  {
+    range: "Nov 2026 — Present",
+    role: "Sr. Full Stack Engineer",
+    org: "Neta AI Inc.",
+    note: "Building full-stack systems for regulatory compliance and helping Fortune 500 customers track and optimize savings.",
+  },
   {
     range: "Dec 2024 — Feb 2026",
     role: "Sr. Full Stack Engineer",
